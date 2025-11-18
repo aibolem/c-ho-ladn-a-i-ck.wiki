@@ -41,3 +41,5 @@ https://aibolem.github.io/c-ho-ladn-a-i-ck/
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/a01854cf-7760-402e-a7a6-e5eac43190e1" />
 
 
+[108 key piano frequencies](https://www.google.com/search?sca_esv=5046443ecb82d3e7&sxsrf=AE3TifN3u5CnfZoKuVLBaKbn0QFI6q04ZQ:1763344796171&udm=2&fbs=AIIjpHw2KGh6wpocn18KLjPMw8n5hbs_MEok0im-cglyXMxaESELaVllILp-aU3jgjaGspeqZ_b9pghDncjnw0zl9xiMB1uVYU6t1Nu9B2AzkaLpcLaoVRYekS2wVGV7RUHJeKvwrZgBXAubLEmrqUF1LEK8Va0LiG6BobsA0kQDyFtkFgoIDd_rpyPXZF37BI3SeEZNi_ZkWE0iKrZRQpYpq3RMcJIpjA&q=108+key+piano+frequencies&sa=X&ved=2ahUKEwjP2MShi_iQAxUaTKQEHdUZAZ0QtKgLegQIEhAB&biw=1366&bih=607&dpr=1)
+
