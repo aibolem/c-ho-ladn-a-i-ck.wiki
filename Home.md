@@ -5,7 +5,6 @@ https://en.wikipedia.org/wiki/Music_and_mathematics
 <img width="843" height="474" alt="image" src="https://github.com/user-attachments/assets/f07ef215-9162-4f26-bfca-1c046e8e9d00" />
 
 
-<img width="843" height="474" alt="image" src="https://github.com/user-attachments/assets/d3c5c554-c1a8-4a64-8d3e-0d0eea90d866" />
 
 https://eivko.ru/midi-tuning-standard
 
